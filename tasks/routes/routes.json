@@ -1,0 +1,901 @@
+{
+  "schema": "igpbench.routes/1",
+  "generated": "2026-09-20",
+  "routes": [
+    {
+      "id": "M12#1",
+      "group": "M12",
+      "sheet_group": "M12",
+      "registered": true,
+      "class_vector": [
+        "2C",
+        "3A",
+        "12A"
+      ],
+      "class_alternatives": [
+        [
+          "2C"
+        ],
+        [
+          "3A"
+        ],
+        [
+          "12A"
+        ]
+      ],
+      "fused_labels": [],
+      "ambient": "Aut(M12)",
+      "ambient_group": "M12.2",
+      "note": null,
+      "r": 3,
+      "route_type": "three_point",
+      "sources": [
+        "MM18",
+        "Ro16",
+        "Ma00"
+      ],
+      "flags": [],
+      "needs_review": false,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": true,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(2C, 3A, 12A) [Aut(M12)]"
+    },
+    {
+      "id": "M12#2",
+      "group": "M12",
+      "sheet_group": "M12",
+      "registered": true,
+      "class_vector": [
+        "4B",
+        "4B",
+        "10A"
+      ],
+      "class_alternatives": [
+        [
+          "4B"
+        ],
+        [
+          "4B"
+        ],
+        [
+          "10A"
+        ]
+      ],
+      "fused_labels": [],
+      "ambient": null,
+      "ambient_group": null,
+      "note": null,
+      "r": 3,
+      "route_type": "three_point",
+      "sources": [
+        "MM18",
+        "Ro16",
+        "Ma00"
+      ],
+      "flags": [],
+      "needs_review": false,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": true,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(4B, 4B, 10A)"
+    },
+    {
+      "id": "M12#3",
+      "group": "M12",
+      "sheet_group": "M12",
+      "registered": true,
+      "class_vector": [
+        "4A",
+        "4A",
+        "10A"
+      ],
+      "class_alternatives": [
+        [
+          "4A"
+        ],
+        [
+          "4A"
+        ],
+        [
+          "10A"
+        ]
+      ],
+      "fused_labels": [],
+      "ambient": null,
+      "ambient_group": null,
+      "note": null,
+      "r": 3,
+      "route_type": "three_point",
+      "sources": [
+        "MM18",
+        "Ro16",
+        "Ma00"
+      ],
+      "flags": [],
+      "needs_review": false,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": true,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(4A, 4A, 10A)"
+    },
+    {
+      "id": "M12#4",
+      "group": "M12",
+      "sheet_group": "M12",
+      "registered": true,
+      "class_vector": [
+        "3A",
+        "3A",
+        "6A"
+      ],
+      "class_alternatives": [
+        [
+          "3A"
+        ],
+        [
+          "3A"
+        ],
+        [
+          "6A"
+        ]
+      ],
+      "fused_labels": [],
+      "ambient": null,
+      "ambient_group": null,
+      "note": null,
+      "r": 3,
+      "route_type": "three_point",
+      "sources": [
+        "MM18",
+        "Ro16",
+        "Ma00"
+      ],
+      "flags": [],
+      "needs_review": false,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": true,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(3A, 3A, 6A)"
+    },
+    {
+      "id": "M12#5",
+      "group": "M12",
+      "sheet_group": "M12",
+      "registered": true,
+      "class_vector": [
+        "2B",
+        "2B",
+        "2A",
+        "8B"
+      ],
+      "class_alternatives": [
+        [
+          "2B"
+        ],
+        [
+          "2B"
+        ],
+        [
+          "2A"
+        ],
+        [
+          "8B"
+        ]
+      ],
+      "fused_labels": [],
+      "ambient": null,
+      "ambient_group": null,
+      "note": "M12, 12a",
+      "r": 4,
+      "route_type": "four_point",
+      "sources": [
+        "MM18",
+        "Ro16",
+        "Ma00"
+      ],
+      "flags": [],
+      "needs_review": false,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": false,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(2B, 2B, 2A, 8B) [M12, 12a]"
+    },
+    {
+      "id": "M11#1",
+      "group": "M11",
+      "sheet_group": "M11",
+      "registered": true,
+      "class_vector": [
+        "2A",
+        "3A",
+        "3A",
+        "3A"
+      ],
+      "class_alternatives": [
+        [
+          "2A"
+        ],
+        [
+          "3A"
+        ],
+        [
+          "3A"
+        ],
+        [
+          "3A"
+        ]
+      ],
+      "fused_labels": [],
+      "ambient": null,
+      "ambient_group": null,
+      "note": null,
+      "r": 4,
+      "route_type": "four_point",
+      "sources": [
+        "KoM11"
+      ],
+      "flags": [],
+      "needs_review": false,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": false,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(2A, 3A, 3A, 3A)"
+    },
+    {
+      "id": "M11#2",
+      "group": "M11",
+      "sheet_group": "M11",
+      "registered": true,
+      "class_vector": [
+        "2A",
+        "2A",
+        "3A",
+        "5A"
+      ],
+      "class_alternatives": [
+        [
+          "2A"
+        ],
+        [
+          "2A"
+        ],
+        [
+          "3A"
+        ],
+        [
+          "5A"
+        ]
+      ],
+      "fused_labels": [],
+      "ambient": null,
+      "ambient_group": null,
+      "note": null,
+      "r": 4,
+      "route_type": "four_point",
+      "sources": [
+        "KoM11"
+      ],
+      "flags": [],
+      "needs_review": false,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": false,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(2A, 2A, 3A, 5A)"
+    },
+    {
+      "id": "M11#3",
+      "group": "M11",
+      "sheet_group": "M11",
+      "registered": true,
+      "class_vector": [
+        "2A",
+        "2A",
+        "3A",
+        "4A"
+      ],
+      "class_alternatives": [
+        [
+          "2A"
+        ],
+        [
+          "2A"
+        ],
+        [
+          "3A"
+        ],
+        [
+          "4A"
+        ]
+      ],
+      "fused_labels": [],
+      "ambient": null,
+      "ambient_group": null,
+      "note": null,
+      "r": 4,
+      "route_type": "four_point",
+      "sources": [
+        "KoM11"
+      ],
+      "flags": [],
+      "needs_review": false,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": false,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(2A, 2A, 3A, 4A)"
+    },
+    {
+      "id": "M22#1",
+      "group": "M22",
+      "sheet_group": "M22",
+      "registered": true,
+      "class_vector": [
+        "2B",
+        "4C",
+        "11A"
+      ],
+      "class_alternatives": [
+        [
+          "2B"
+        ],
+        [
+          "4C"
+        ],
+        [
+          "11A"
+        ]
+      ],
+      "fused_labels": [],
+      "ambient": "Aut(M22)",
+      "ambient_group": "M22.2",
+      "note": null,
+      "r": 3,
+      "route_type": "three_point",
+      "sources": [
+        "MM18",
+        "Ko17",
+        "BW17"
+      ],
+      "flags": [],
+      "needs_review": false,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": true,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(2B, 4C, 11A) [Aut(M22)]"
+    },
+    {
+      "id": "M22#2",
+      "group": "M22",
+      "sheet_group": "M22",
+      "registered": true,
+      "class_vector": [
+        "2B",
+        "2A",
+        "2C",
+        "6A"
+      ],
+      "class_alternatives": [
+        [
+          "2B"
+        ],
+        [
+          "2A"
+        ],
+        [
+          "2C"
+        ],
+        [
+          "6A"
+        ]
+      ],
+      "fused_labels": [],
+      "ambient": "Aut(M22)",
+      "ambient_group": "M22.2",
+      "note": null,
+      "r": 4,
+      "route_type": "four_point",
+      "sources": [
+        "MM18",
+        "Ko17",
+        "BW17"
+      ],
+      "flags": [],
+      "needs_review": false,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": false,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(2B, 2A, 2C, 6A) [Aut(M22)]"
+    },
+    {
+      "id": "M22#3",
+      "group": "M22",
+      "sheet_group": "M22",
+      "registered": true,
+      "class_vector": [
+        "2A",
+        "2A",
+        "6A",
+        "6A"
+      ],
+      "class_alternatives": [
+        [
+          "2A"
+        ],
+        [
+          "2A"
+        ],
+        [
+          "6A"
+        ],
+        [
+          "6A"
+        ]
+      ],
+      "fused_labels": [],
+      "ambient": null,
+      "ambient_group": null,
+      "note": null,
+      "r": 4,
+      "route_type": "four_point",
+      "sources": [
+        "MM18",
+        "Ko17",
+        "BW17"
+      ],
+      "flags": [
+        "derived"
+      ],
+      "needs_review": true,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": false,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(2A, 2A, 6A, 6A) [derived]"
+    },
+    {
+      "id": "M22#4",
+      "group": "M22",
+      "sheet_group": "M22",
+      "registered": true,
+      "class_vector": [
+        "11AB",
+        "2B",
+        "4C"
+      ],
+      "class_alternatives": [
+        [
+          "11A",
+          "11B"
+        ],
+        [
+          "2B"
+        ],
+        [
+          "4C"
+        ]
+      ],
+      "fused_labels": [
+        "11AB"
+      ],
+      "ambient": "Aut(M22)",
+      "ambient_group": "M22.2",
+      "note": null,
+      "r": 3,
+      "route_type": "three_point",
+      "sources": [
+        "MM18",
+        "Ko17",
+        "BW17"
+      ],
+      "flags": [],
+      "needs_review": false,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": true,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(11AB, 2B, 4C) [Aut(M22)]"
+    },
+    {
+      "id": "M23#1",
+      "group": "M23",
+      "sheet_group": "M23",
+      "registered": true,
+      "class_vector": [
+        "2A",
+        "23A",
+        "23B"
+      ],
+      "class_alternatives": [
+        [
+          "2A"
+        ],
+        [
+          "23A"
+        ],
+        [
+          "23B"
+        ]
+      ],
+      "fused_labels": [],
+      "ambient": null,
+      "ambient_group": null,
+      "note": null,
+      "r": 3,
+      "route_type": "three_point",
+      "sources": [
+        "HJLPPZ26"
+      ],
+      "flags": [],
+      "needs_review": false,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": false,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(2A, 23A, 23B)"
+    },
+    {
+      "id": "M24#1",
+      "group": "M24",
+      "sheet_group": "M24",
+      "registered": true,
+      "class_vector": [
+        "12B",
+        "2A",
+        "2A",
+        "2A"
+      ],
+      "class_alternatives": [
+        [
+          "12B"
+        ],
+        [
+          "2A"
+        ],
+        [
+          "2A"
+        ],
+        [
+          "2A"
+        ]
+      ],
+      "fused_labels": [],
+      "ambient": null,
+      "ambient_group": null,
+      "note": null,
+      "r": 4,
+      "route_type": "four_point",
+      "sources": [
+        "Ha22"
+      ],
+      "flags": [],
+      "needs_review": false,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": false,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(12B, 2A, 2A, 2A)"
+    },
+    {
+      "id": "M24#2",
+      "group": "M24",
+      "sheet_group": "M24",
+      "registered": true,
+      "class_vector": [
+        "12B",
+        "12B",
+        "2A",
+        "2A"
+      ],
+      "class_alternatives": [
+        [
+          "12B"
+        ],
+        [
+          "12B"
+        ],
+        [
+          "2A"
+        ],
+        [
+          "2A"
+        ]
+      ],
+      "fused_labels": [],
+      "ambient": null,
+      "ambient_group": null,
+      "note": null,
+      "r": 4,
+      "route_type": "four_point",
+      "sources": [
+        "Ha22"
+      ],
+      "flags": [],
+      "needs_review": false,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": false,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(12B, 12B, 2A, 2A)"
+    },
+    {
+      "id": "M24#3",
+      "group": "M24",
+      "sheet_group": "M24",
+      "registered": true,
+      "class_vector": [
+        "12B",
+        "12B",
+        "12B",
+        "12B"
+      ],
+      "class_alternatives": [
+        [
+          "12B"
+        ],
+        [
+          "12B"
+        ],
+        [
+          "12B"
+        ],
+        [
+          "12B"
+        ]
+      ],
+      "fused_labels": [],
+      "ambient": null,
+      "ambient_group": null,
+      "note": null,
+      "r": 4,
+      "route_type": "four_point",
+      "sources": [
+        "Ha22"
+      ],
+      "flags": [],
+      "needs_review": false,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": false,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(12B, 12B, 12B, 12B)"
+    },
+    {
+      "id": "M22#5",
+      "group": "M22",
+      "sheet_group": "M22",
+      "registered": true,
+      "class_vector": [
+        "2B",
+        "5A",
+        "12A"
+      ],
+      "class_alternatives": [
+        [
+          "2B"
+        ],
+        [
+          "5A"
+        ],
+        [
+          "12A"
+        ]
+      ],
+      "fused_labels": [],
+      "ambient": "Aut(M22)",
+      "ambient_group": "M22.2",
+      "note": null,
+      "r": 3,
+      "route_type": "three_point",
+      "sources": [
+        "Ko21"
+      ],
+      "flags": [],
+      "needs_review": false,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": true,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(2B, 5A, 12A) [Aut(M22)]"
+    },
+    {
+      "id": "M22#6",
+      "group": "M22",
+      "sheet_group": "M22",
+      "registered": true,
+      "class_vector": [
+        "5A",
+        "5A",
+        "6A"
+      ],
+      "class_alternatives": [
+        [
+          "5A"
+        ],
+        [
+          "5A"
+        ],
+        [
+          "6A"
+        ]
+      ],
+      "fused_labels": [],
+      "ambient": null,
+      "ambient_group": null,
+      "note": null,
+      "r": 3,
+      "route_type": "three_point",
+      "sources": [
+        "Ko21"
+      ],
+      "flags": [],
+      "needs_review": false,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": false,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(5A, 5A, 6A)"
+    },
+    {
+      "id": "M22#7",
+      "group": "M22",
+      "sheet_group": "M22",
+      "registered": true,
+      "class_vector": [
+        "2A",
+        "11A",
+        "11B"
+      ],
+      "class_alternatives": [
+        [
+          "2A"
+        ],
+        [
+          "11A"
+        ],
+        [
+          "11B"
+        ]
+      ],
+      "fused_labels": [],
+      "ambient": null,
+      "ambient_group": null,
+      "note": null,
+      "r": 3,
+      "route_type": "three_point",
+      "sources": [
+        "MM18"
+      ],
+      "flags": [],
+      "needs_review": false,
+      "steps": [
+        "generating_tuple",
+        "braid_orbit",
+        "geometric_cover",
+        "regular_family",
+        "terminal_polynomial"
+      ],
+      "rigidity": false,
+      "family": null,
+      "parameters": {},
+      "sheet_text": "(2A, 11A, 11B)"
+    }
+  ]
+}
