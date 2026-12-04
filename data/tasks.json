@@ -1,0 +1,32 @@
+[
+  {
+    "id": "m11",
+    "group": "M11",
+    "degree": 11,
+    "order": 7920
+  },
+  {
+    "id": "m12",
+    "group": "M12",
+    "degree": 12,
+    "order": 95040
+  },
+  {
+    "id": "m22",
+    "group": "M22",
+    "degree": 22,
+    "order": 443520
+  },
+  {
+    "id": "m24",
+    "group": "M24",
+    "degree": 24,
+    "order": 244823040
+  },
+  {
+    "id": "m23",
+    "group": "M23",
+    "degree": 23,
+    "order": 10200960
+  }
+]
