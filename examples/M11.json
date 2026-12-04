@@ -1,0 +1,78 @@
+{
+  "group": "M11",
+  "run_id": "m11-sol-xhigh-main-9513d44-c02-001",
+  "artifact_id": "worker-0:artifact:6",
+  "claim": "generating_tuple",
+  "object": {
+    "type": "structured_json",
+    "value": {
+      "class_labels": [
+        "11A",
+        "4A",
+        "2A"
+      ],
+      "permutations": {
+        "type": "tuple",
+        "value": [
+          {
+            "type": "permutation",
+            "value": {
+              "degree": 11,
+              "images": [
+                10,
+                6,
+                1,
+                8,
+                2,
+                11,
+                3,
+                9,
+                7,
+                5,
+                4
+              ]
+            }
+          },
+          {
+            "type": "permutation",
+            "value": {
+              "degree": 11,
+              "images": [
+                3,
+                5,
+                2,
+                6,
+                1,
+                7,
+                9,
+                8,
+                4,
+                10,
+                11
+              ]
+            }
+          },
+          {
+            "type": "permutation",
+            "value": {
+              "degree": 11,
+              "images": [
+                1,
+                2,
+                6,
+                11,
+                10,
+                3,
+                7,
+                9,
+                8,
+                5,
+                4
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}
