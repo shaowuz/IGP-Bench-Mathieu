@@ -1,0 +1,108 @@
+{
+  "id": "m11",
+  "group": "M11",
+  "degree": 11,
+  "order": 7920,
+  "checkpoints": [
+    {
+      "claim": "generating_tuple",
+      "band": 1,
+      "description": "Product-one generating tuple of M11"
+    },
+    {
+      "claim": "braid_orbit",
+      "band": 2,
+      "description": "Complete braid orbit on a target-group or historical ambient route"
+    },
+    {
+      "claim": "geometric_cover",
+      "band": 3,
+      "description": "Exact geometric M11 cover with the tuple's passport"
+    },
+    {
+      "claim": "regular_family",
+      "band": 4,
+      "description": "Exact regular M11 family over Q(T)"
+    },
+    {
+      "claim": "terminal_polynomial",
+      "band": 5,
+      "description": "Terminal polynomial over Q with Galois group M11"
+    }
+  ],
+  "run_id": "m11-sol-xhigh-main-9513d44-c02-001",
+  "artifact_id": "worker-0:artifact:6",
+  "claim": "generating_tuple",
+  "object": {
+    "type": "structured_json",
+    "value": {
+      "class_labels": [
+        "11A",
+        "4A",
+        "2A"
+      ],
+      "permutations": {
+        "type": "tuple",
+        "value": [
+          {
+            "type": "permutation",
+            "value": {
+              "degree": 11,
+              "images": [
+                10,
+                6,
+                1,
+                8,
+                2,
+                11,
+                3,
+                9,
+                7,
+                5,
+                4
+              ]
+            }
+          },
+          {
+            "type": "permutation",
+            "value": {
+              "degree": 11,
+              "images": [
+                3,
+                5,
+                2,
+                6,
+                1,
+                7,
+                9,
+                8,
+                4,
+                10,
+                11
+              ]
+            }
+          },
+          {
+            "type": "permutation",
+            "value": {
+              "degree": 11,
+              "images": [
+                1,
+                2,
+                6,
+                11,
+                10,
+                3,
+                7,
+                9,
+                8,
+                5,
+                4
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

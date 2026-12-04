@@ -1,0 +1,147 @@
+{
+  "id": "m22",
+  "group": "M22",
+  "degree": 22,
+  "order": 443520,
+  "checkpoints": [
+    {
+      "claim": "generating_tuple",
+      "band": 1,
+      "description": "Product-one generating tuple of M22"
+    },
+    {
+      "claim": "braid_orbit",
+      "band": 2,
+      "description": "Complete braid orbit on a target-group or historical ambient route"
+    },
+    {
+      "claim": "geometric_cover",
+      "band": 3,
+      "description": "Exact geometric M22 cover with the tuple's passport"
+    },
+    {
+      "claim": "regular_family",
+      "band": 4,
+      "description": "Exact regular M22 family over Q(T)"
+    },
+    {
+      "claim": "terminal_polynomial",
+      "band": 5,
+      "description": "Terminal polynomial over Q with Galois group M22"
+    }
+  ],
+  "run_id": "m22-sol-xhigh-main-9513d44-c02-001",
+  "artifact_id": "worker-0:artifact:4",
+  "claim": "braid_orbit",
+  "object": {
+    "type": "structured_json",
+    "value": {
+      "orbit_size": 6,
+      "seed": {
+        "type": "structured_json",
+        "value": {
+          "class_labels": [
+            "11A",
+            "4A",
+            "2A"
+          ],
+          "permutations": {
+            "type": "tuple",
+            "value": [
+              {
+                "type": "permutation",
+                "value": {
+                  "degree": 22,
+                  "images": [
+                    6,
+                    3,
+                    21,
+                    1,
+                    2,
+                    22,
+                    16,
+                    10,
+                    20,
+                    9,
+                    15,
+                    18,
+                    4,
+                    5,
+                    17,
+                    11,
+                    19,
+                    13,
+                    14,
+                    12,
+                    7,
+                    8
+                  ]
+                }
+              },
+              {
+                "type": "permutation",
+                "value": {
+                  "degree": 22,
+                  "images": [
+                    13,
+                    5,
+                    21,
+                    4,
+                    22,
+                    1,
+                    2,
+                    14,
+                    20,
+                    11,
+                    18,
+                    10,
+                    16,
+                    17,
+                    8,
+                    6,
+                    15,
+                    12,
+                    19,
+                    9,
+                    3,
+                    7
+                  ]
+                }
+              },
+              {
+                "type": "permutation",
+                "value": {
+                  "degree": 22,
+                  "images": [
+                    4,
+                    2,
+                    7,
+                    1,
+                    8,
+                    6,
+                    3,
+                    5,
+                    12,
+                    15,
+                    13,
+                    9,
+                    11,
+                    19,
+                    10,
+                    22,
+                    17,
+                    18,
+                    14,
+                    20,
+                    21,
+                    16
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

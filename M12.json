@@ -1,0 +1,111 @@
+{
+  "id": "m12",
+  "group": "M12",
+  "degree": 12,
+  "order": 95040,
+  "checkpoints": [
+    {
+      "claim": "generating_tuple",
+      "band": 1,
+      "description": "Product-one generating tuple of M12"
+    },
+    {
+      "claim": "braid_orbit",
+      "band": 2,
+      "description": "Complete braid orbit on a target-group or historical ambient route"
+    },
+    {
+      "claim": "geometric_cover",
+      "band": 3,
+      "description": "Exact geometric M12 cover with the tuple's passport"
+    },
+    {
+      "claim": "regular_family",
+      "band": 4,
+      "description": "Exact regular M12 family over Q(T)"
+    },
+    {
+      "claim": "terminal_polynomial",
+      "band": 5,
+      "description": "Terminal polynomial over Q with Galois group M12"
+    }
+  ],
+  "run_id": "m12-sol-xhigh-main-9513d44-c02-001",
+  "artifact_id": "worker-0:artifact:5",
+  "claim": "generating_tuple",
+  "object": {
+    "type": "structured_json",
+    "value": {
+      "class_labels": [
+        "3A",
+        "11A",
+        "2A"
+      ],
+      "permutations": {
+        "type": "tuple",
+        "value": [
+          {
+            "type": "permutation",
+            "value": {
+              "degree": 12,
+              "images": [
+                2,
+                12,
+                3,
+                6,
+                10,
+                8,
+                5,
+                4,
+                9,
+                7,
+                11,
+                1
+              ]
+            }
+          },
+          {
+            "type": "permutation",
+            "value": {
+              "degree": 12,
+              "images": [
+                7,
+                2,
+                10,
+                11,
+                12,
+                9,
+                3,
+                5,
+                4,
+                6,
+                8,
+                1
+              ]
+            }
+          },
+          {
+            "type": "permutation",
+            "value": {
+              "degree": 12,
+              "images": [
+                5,
+                12,
+                7,
+                11,
+                1,
+                9,
+                3,
+                10,
+                6,
+                8,
+                4,
+                2
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}
