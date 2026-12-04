@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "system": {
+    "name": "Archived witness replay"
+  },
+  "task": "M23",
+  "run_id": "m23-witness-demo"
+}
