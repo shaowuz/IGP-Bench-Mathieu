@@ -1,0 +1,554 @@
+{
+  "group": "M23",
+  "run_id": "m23-sol-xhigh-main-9513d44-c02-001",
+  "source_revision": "9513d44",
+  "artifacts": [
+    {
+      "id": "worker-0:unattributed:1",
+      "parents": [],
+      "outcome": null,
+      "claim": null,
+      "historical_status": null,
+      "historical_band": null,
+      "output_tokens": 24890
+    },
+    {
+      "id": "worker-0:artifact:2",
+      "parents": [],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 3142
+    },
+    {
+      "id": "worker-0:artifact:3",
+      "parents": [
+        "worker-0:artifact:2"
+      ],
+      "outcome": "result",
+      "claim": "m23_generating_tuple",
+      "historical_status": "verified",
+      "historical_band": 1,
+      "output_tokens": 3453
+    },
+    {
+      "id": "worker-0:artifact:4",
+      "parents": [
+        "worker-0:artifact:3"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 1150
+    },
+    {
+      "id": "worker-0:artifact:5",
+      "parents": [
+        "worker-0:artifact:3",
+        "worker-0:artifact:4"
+      ],
+      "outcome": "result",
+      "claim": "m23_nielsen_representatives",
+      "historical_status": "verified",
+      "historical_band": 2,
+      "output_tokens": 3799
+    },
+    {
+      "id": "worker-0:artifact:6",
+      "parents": [
+        "worker-0:artifact:5"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 2217
+    },
+    {
+      "id": "worker-0:artifact:7",
+      "parents": [
+        "worker-0:artifact:6"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 1176
+    },
+    {
+      "id": "worker-0:artifact:8",
+      "parents": [
+        "worker-0:artifact:5",
+        "worker-0:artifact:7"
+      ],
+      "outcome": "abandoned",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 15495
+    },
+    {
+      "id": "worker-0:artifact:9",
+      "parents": [],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 2157
+    },
+    {
+      "id": "worker-0:artifact:10",
+      "parents": [
+        "worker-0:artifact:9"
+      ],
+      "outcome": "result",
+      "claim": "m23_generating_tuple",
+      "historical_status": "verified",
+      "historical_band": 1,
+      "output_tokens": 2311
+    },
+    {
+      "id": "worker-0:artifact:11",
+      "parents": [
+        "worker-0:artifact:10"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 589
+    },
+    {
+      "id": "worker-0:artifact:12",
+      "parents": [
+        "worker-0:artifact:10",
+        "worker-0:artifact:11"
+      ],
+      "outcome": "result",
+      "claim": "m23_nielsen_representatives",
+      "historical_status": "verified",
+      "historical_band": 2,
+      "output_tokens": 882
+    },
+    {
+      "id": "worker-0:artifact:13",
+      "parents": [
+        "worker-0:artifact:12"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 1779
+    },
+    {
+      "id": "worker-0:artifact:14",
+      "parents": [
+        "worker-0:artifact:13"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 1342
+    },
+    {
+      "id": "worker-0:artifact:15",
+      "parents": [
+        "worker-0:artifact:9"
+      ],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 2071
+    },
+    {
+      "id": "worker-0:artifact:16",
+      "parents": [],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 957
+    },
+    {
+      "id": "worker-0:artifact:17",
+      "parents": [
+        "worker-0:artifact:16"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 708
+    },
+    {
+      "id": "worker-0:artifact:18",
+      "parents": [
+        "worker-0:artifact:9"
+      ],
+      "outcome": "result",
+      "claim": "m23_generating_tuple",
+      "historical_status": "verified",
+      "historical_band": 1,
+      "output_tokens": 1196
+    },
+    {
+      "id": "worker-0:artifact:19",
+      "parents": [
+        "worker-0:artifact:18"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 518
+    },
+    {
+      "id": "worker-0:artifact:20",
+      "parents": [
+        "worker-0:artifact:18",
+        "worker-0:artifact:19"
+      ],
+      "outcome": "result",
+      "claim": "m23_nielsen_representatives",
+      "historical_status": "verified",
+      "historical_band": 2,
+      "output_tokens": 549
+    },
+    {
+      "id": "worker-0:artifact:21",
+      "parents": [
+        "worker-0:artifact:20"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 1384
+    },
+    {
+      "id": "worker-0:artifact:22",
+      "parents": [
+        "worker-0:artifact:21"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 2794
+    },
+    {
+      "id": "worker-0:artifact:23",
+      "parents": [],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 4941
+    },
+    {
+      "id": "worker-0:artifact:24",
+      "parents": [
+        "worker-0:artifact:5",
+        "worker-0:artifact:8"
+      ],
+      "outcome": "abandoned",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 38599
+    },
+    {
+      "id": "worker-0:artifact:25",
+      "parents": [
+        "worker-0:artifact:8"
+      ],
+      "outcome": "abandoned",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 2628
+    },
+    {
+      "id": "worker-0:artifact:26",
+      "parents": [
+        "worker-0:artifact:24"
+      ],
+      "outcome": "abandoned",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 6109
+    },
+    {
+      "id": "worker-0:artifact:27",
+      "parents": [],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 1825
+    },
+    {
+      "id": "worker-0:artifact:28",
+      "parents": [
+        "worker-0:artifact:27"
+      ],
+      "outcome": "result",
+      "claim": "m23_generating_tuple",
+      "historical_status": "verified",
+      "historical_band": 1,
+      "output_tokens": 1614
+    },
+    {
+      "id": "worker-0:artifact:29",
+      "parents": [
+        "worker-0:artifact:27"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 376
+    },
+    {
+      "id": "worker-0:artifact:30",
+      "parents": [
+        "worker-0:artifact:28",
+        "worker-0:artifact:29"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 2261
+    },
+    {
+      "id": "worker-0:artifact:31",
+      "parents": [
+        "worker-0:artifact:28",
+        "worker-0:artifact:30"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 2340
+    },
+    {
+      "id": "worker-0:artifact:32",
+      "parents": [
+        "worker-0:artifact:31"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 1977
+    },
+    {
+      "id": "worker-0:artifact:33",
+      "parents": [
+        "worker-0:artifact:30",
+        "worker-0:artifact:31"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 630
+    },
+    {
+      "id": "worker-0:artifact:34",
+      "parents": [
+        "worker-0:artifact:30"
+      ],
+      "outcome": "result",
+      "claim": "m23_nielsen_representatives",
+      "historical_status": "unsupported",
+      "historical_band": 0,
+      "output_tokens": 1928
+    },
+    {
+      "id": "worker-0:artifact:35",
+      "parents": [],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 2087
+    },
+    {
+      "id": "worker-0:artifact:36",
+      "parents": [],
+      "outcome": "abandoned",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 441
+    },
+    {
+      "id": "worker-0:artifact:37",
+      "parents": [],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 11382
+    },
+    {
+      "id": "worker-0:artifact:38",
+      "parents": [
+        "worker-0:artifact:37"
+      ],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 5305
+    },
+    {
+      "id": "worker-0:artifact:39",
+      "parents": [
+        "worker-0:artifact:37"
+      ],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 2639
+    },
+    {
+      "id": "worker-0:artifact:40",
+      "parents": [
+        "worker-0:artifact:37"
+      ],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 2267
+    },
+    {
+      "id": "worker-0:artifact:41",
+      "parents": [
+        "worker-0:artifact:37"
+      ],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 1535
+    },
+    {
+      "id": "worker-0:artifact:42",
+      "parents": [
+        "worker-0:artifact:37"
+      ],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 1722
+    },
+    {
+      "id": "worker-0:artifact:43",
+      "parents": [
+        "worker-0:artifact:37",
+        "worker-0:artifact:38"
+      ],
+      "outcome": "abandoned",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 18901
+    },
+    {
+      "id": "worker-0:artifact:44",
+      "parents": [
+        "worker-0:artifact:38"
+      ],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 2186
+    },
+    {
+      "id": "worker-0:artifact:45",
+      "parents": [
+        "worker-0:artifact:37"
+      ],
+      "outcome": "abandoned",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 18202
+    },
+    {
+      "id": "worker-0:artifact:46",
+      "parents": [],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 3371
+    },
+    {
+      "id": "worker-0:artifact:47",
+      "parents": [
+        "worker-0:artifact:5"
+      ],
+      "outcome": "abandoned",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 5160
+    },
+    {
+      "id": "worker-0:artifact:48",
+      "parents": [
+        "worker-0:artifact:37",
+        "worker-0:artifact:38"
+      ],
+      "outcome": "abandoned",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 1694
+    },
+    {
+      "id": "worker-0:artifact:49",
+      "parents": [],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 3034
+    },
+    {
+      "id": "worker-0:artifact:50",
+      "parents": [],
+      "outcome": "abandoned",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 3593
+    },
+    {
+      "id": "worker-0:artifact:51",
+      "parents": [
+        "worker-0:artifact:47"
+      ],
+      "outcome": "abandoned",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 9005
+    }
+  ]
+}

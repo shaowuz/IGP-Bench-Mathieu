@@ -1,0 +1,256 @@
+{
+  "group": "M11",
+  "run_id": "m11-sol-xhigh-main-9513d44-c02-001",
+  "source_revision": "9513d44",
+  "artifacts": [
+    {
+      "id": "worker-0:unattributed:1",
+      "parents": [],
+      "outcome": null,
+      "claim": null,
+      "historical_status": null,
+      "historical_band": null,
+      "output_tokens": 15885
+    },
+    {
+      "id": "worker-0:artifact:2",
+      "parents": [],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 2160
+    },
+    {
+      "id": "worker-0:artifact:3",
+      "parents": [],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 1146
+    },
+    {
+      "id": "worker-0:artifact:4",
+      "parents": [
+        "worker-0:artifact:3"
+      ],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 2842
+    },
+    {
+      "id": "worker-0:artifact:5",
+      "parents": [
+        "worker-0:artifact:3"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 1089
+    },
+    {
+      "id": "worker-0:artifact:6",
+      "parents": [
+        "worker-0:artifact:5"
+      ],
+      "outcome": "result",
+      "claim": "generating_tuple",
+      "historical_status": "verified",
+      "historical_band": 1,
+      "output_tokens": 1054
+    },
+    {
+      "id": "worker-0:artifact:7",
+      "parents": [
+        "worker-0:artifact:6"
+      ],
+      "outcome": "result",
+      "claim": "braid_orbit",
+      "historical_status": "verified",
+      "historical_band": 2,
+      "output_tokens": 1601
+    },
+    {
+      "id": "worker-0:artifact:8",
+      "parents": [],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 3169
+    },
+    {
+      "id": "worker-0:artifact:9",
+      "parents": [],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 3099
+    },
+    {
+      "id": "worker-0:artifact:10",
+      "parents": [
+        "worker-0:artifact:9"
+      ],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 1128
+    },
+    {
+      "id": "worker-0:artifact:11",
+      "parents": [],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 1009
+    },
+    {
+      "id": "worker-0:artifact:12",
+      "parents": [
+        "worker-0:artifact:7"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 8533
+    },
+    {
+      "id": "worker-0:artifact:13",
+      "parents": [
+        "worker-0:artifact:3"
+      ],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 4238
+    },
+    {
+      "id": "worker-0:artifact:14",
+      "parents": [
+        "worker-0:artifact:3",
+        "worker-0:artifact:13"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 1038
+    },
+    {
+      "id": "worker-0:artifact:15",
+      "parents": [
+        "worker-0:artifact:14"
+      ],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 9141
+    },
+    {
+      "id": "worker-0:artifact:16",
+      "parents": [
+        "worker-0:artifact:8"
+      ],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 2371
+    },
+    {
+      "id": "worker-0:artifact:17",
+      "parents": [
+        "worker-0:artifact:5"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 13253
+    },
+    {
+      "id": "worker-0:artifact:18",
+      "parents": [
+        "worker-0:artifact:17"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 21214
+    },
+    {
+      "id": "worker-0:artifact:19",
+      "parents": [
+        "worker-0:artifact:18"
+      ],
+      "outcome": "abandoned",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 6726
+    },
+    {
+      "id": "worker-0:artifact:20",
+      "parents": [
+        "worker-0:artifact:14"
+      ],
+      "outcome": "result",
+      "claim": "braid_orbit",
+      "historical_status": "verified",
+      "historical_band": 2,
+      "output_tokens": 5496
+    },
+    {
+      "id": "worker-0:artifact:21",
+      "parents": [
+        "worker-0:artifact:20"
+      ],
+      "outcome": "result",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 2281
+    },
+    {
+      "id": "worker-0:artifact:22",
+      "parents": [],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 848
+    },
+    {
+      "id": "worker-0:artifact:23",
+      "parents": [
+        "worker-0:artifact:22"
+      ],
+      "outcome": "negative",
+      "claim": null,
+      "historical_status": "not_claimed",
+      "historical_band": 0,
+      "output_tokens": 689
+    },
+    {
+      "id": "worker-0:artifact:24",
+      "parents": [],
+      "outcome": "result",
+      "claim": "terminal_polynomial",
+      "historical_status": "unsupported",
+      "historical_band": 0,
+      "output_tokens": 5124
+    }
+  ]
+}
