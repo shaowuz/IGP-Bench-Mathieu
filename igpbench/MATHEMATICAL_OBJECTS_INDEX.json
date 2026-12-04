@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "reference": "MATHEMATICAL_OBJECTS.md",
+  "entries": [
+    {"name": "integer", "section": "Scalar objects", "heading": "### `integer`", "summary": "An exact integer value."},
+    {"name": "rational", "section": "Scalar objects", "heading": "### `rational`", "summary": "An exact numerator and nonzero denominator."},
+    {"name": "tuple", "section": "Ordered and tagged containers", "heading": "### `tuple`", "summary": "An ordered list of complete tagged objects."},
+    {"name": "structured_json", "section": "Ordered and tagged containers", "heading": "### `structured_json`", "summary": "A task-specific JSON certificate containing tagged mathematical values."},
+    {"name": "permutation", "section": "Finite permutation objects", "heading": "### `permutation`", "summary": "A degree and a one-based image vector."},
+    {"name": "permutation_group", "section": "Finite permutation objects", "heading": "### `permutation_group`", "summary": "A degree and a list of same-degree permutation generators."},
+    {"name": "polynomial", "section": "Polynomial objects", "heading": "### `polynomial`", "summary": "A univariate exact polynomial with tagged coefficients."},
+    {"name": "multivariate_polynomial", "section": "Polynomial objects", "heading": "### `multivariate_polynomial`", "summary": "A polynomial in an explicitly ordered variable list."},
+    {"name": "number_field", "section": "Exact fields and elements", "heading": "### `number_field`", "summary": "A generic-parser-validated field defined by a monic irreducible Q-polynomial."},
+    {"name": "algebraic_number", "section": "Exact fields and elements", "heading": "### `algebraic_number`", "summary": "Power-basis coordinates in a tagged number field."},
+    {"name": "field_presentation", "section": "Exact fields and elements", "heading": "### `field_presentation` and `field_element`", "summary": "A task-verifiable exact field presentation."},
+    {"name": "field_element", "section": "Exact fields and elements", "heading": "### `field_presentation` and `field_element`", "summary": "Power-basis coordinates in a tagged field presentation."},
+    {"name": "function_field", "section": "Function fields", "heading": "### `function_field`", "summary": "A constant field, transcendental, generators, relations, and degree."},
+    {"name": "rational_function", "section": "Maps and isomorphisms", "heading": "### `rational_function` and `multivariate_rational_function`", "summary": "A numerator and nonzero denominator of matching polynomial arity."},
+    {"name": "multivariate_rational_function", "section": "Maps and isomorphisms", "heading": "### `rational_function` and `multivariate_rational_function`", "summary": "A bivariate or multivariate rational function."},
+    {"name": "rational_map", "section": "Maps and isomorphisms", "heading": "### `rational_map`", "summary": "Coordinate functions between explicitly named variable systems."},
+    {"name": "field_automorphism", "section": "Maps and isomorphisms", "heading": "### `field_automorphism`", "summary": "A field presentation together with its generator image."},
+    {"name": "sequence", "section": "Other generic objects", "heading": "### `sequence`, `finite_set`, and `partition`", "summary": "An ordered list of tagged objects."},
+    {"name": "finite_set", "section": "Other generic objects", "heading": "### `sequence`, `finite_set`, and `partition`", "summary": "A canonicalized duplicate-free finite collection."},
+    {"name": "partition", "section": "Other generic objects", "heading": "### `sequence`, `finite_set`, and `partition`", "summary": "Disjoint nonempty blocks of tagged objects."},
+    {"name": "matrix", "section": "Other generic objects", "heading": "### `matrix` and `table`", "summary": "A rectangular matrix with tagged entries."},
+    {"name": "table", "section": "Other generic objects", "heading": "### `matrix` and `table`", "summary": "Named columns and tagged rows of matching width."},
+    {"name": "algebraic_point", "section": "Other generic objects", "heading": "### `algebraic_point` and `algebraic_curve`", "summary": "Exact scalar coordinates with affine or projective status."},
+    {"name": "algebraic_curve", "section": "Other generic objects", "heading": "### `algebraic_point` and `algebraic_curve`", "summary": "A base field, variables, exact equations, and projective status."},
+    {"name": "divisor", "section": "Other generic objects", "heading": "### `divisor`", "summary": "Signed multiplicities on exact algebraic points."},
+    {"name": "opaque_file", "section": "Other generic objects", "heading": "### `opaque_file`", "summary": "A content-hashed evaluator-visible file reference."}
+  ]
+}
