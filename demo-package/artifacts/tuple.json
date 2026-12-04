@@ -1,0 +1,116 @@
+{
+  "id": "tuple",
+  "sequence": 1,
+  "parents": [],
+  "intent": "Verify an archived generating tuple in degree 23.",
+  "claim": "m23_generating_tuple",
+  "object": {
+    "type": "structured_json",
+    "value": {
+      "class_labels": [
+        "2A",
+        "4A",
+        "23A"
+      ],
+      "permutations": {
+        "type": "tuple",
+        "value": [
+          {
+            "type": "permutation",
+            "value": {
+              "degree": 23,
+              "images": [
+                10,
+                16,
+                3,
+                15,
+                14,
+                23,
+                9,
+                8,
+                7,
+                1,
+                11,
+                12,
+                13,
+                5,
+                4,
+                2,
+                18,
+                17,
+                22,
+                20,
+                21,
+                19,
+                6
+              ]
+            }
+          },
+          {
+            "type": "permutation",
+            "value": {
+              "degree": 23,
+              "images": [
+                18,
+                12,
+                16,
+                19,
+                5,
+                15,
+                23,
+                14,
+                9,
+                13,
+                21,
+                2,
+                4,
+                20,
+                11,
+                1,
+                8,
+                3,
+                10,
+                17,
+                6,
+                22,
+                7
+              ]
+            }
+          },
+          {
+            "type": "permutation",
+            "value": {
+              "degree": 23,
+              "images": [
+                19,
+                3,
+                18,
+                6,
+                8,
+                7,
+                9,
+                17,
+                23,
+                16,
+                15,
+                2,
+                10,
+                5,
+                13,
+                12,
+                1,
+                20,
+                22,
+                14,
+                11,
+                4,
+                21
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "outcome": "result"
+}
